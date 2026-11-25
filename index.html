@@ -132,7 +132,7 @@
   .hero-price-note { margin-top: 8px; font-size: 0.84rem; color: var(--muted); }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
   .hero-photo { margin: 0; }
-  .hero-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
+  .hero-photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
   .hero-photo figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
 
   /* Facts strip */
@@ -175,7 +175,7 @@
   /* Photos */
   .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
   .photo-grid figure { margin: 0; }
-  .photo-grid img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
+  .photo-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px; }
   .photo-grid-3 { grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .photo-grid figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
 
@@ -345,8 +345,8 @@
         </div>
       </div>
       <figure class="hero-photo">
-        <img src="img/bungalow-stue-kjokken.jpg" alt="Stue og kjøkken i en hytte på Solplassen Camping">
-        <figcaption>Stue og kjøkken i en av hyttene</figcaption>
+        <img src="img/hytte-43/stue-kjokken.webp" alt="Stue med salong, kjøkken og spiseplass i hytte 43 på Solplassen Camping" width="1448" height="1086" fetchpriority="high">
+        <figcaption>Stue og kjøkken i hytte 43</figcaption>
       </figure>
     </div>
   </section>
@@ -410,30 +410,30 @@
           plass til opptil fire; uten romdeling disponerer hver arbeider ett soverom.
         </p>
       </div>
-      <div class="photo-grid photo-grid-3">
+      <div class="photo-grid">
         <figure>
-          <img src="img/bungalow-kjokken.jpg" alt="Kjøkken og spisebord i en hytte">
-          <figcaption>Kjøkken i en av hyttene</figcaption>
+          <img src="img/hytte-43/stue-kjokken.webp" alt="Stue med salong, kjøkken og spiseplass i hytte 43" width="1448" height="1086" loading="lazy">
+          <figcaption>Stue og kjøkken – hytte 43</figcaption>
         </figure>
         <figure>
-          <img src="img/hytte-c-stue.jpg" alt="Stue med sofa i en hytte">
-          <figcaption>Stue i en av hyttene</figcaption>
+          <img src="img/hytte-43/kjokken.webp" alt="Kjøkken med spisebord og seks stoler i hytte 43" width="1086" height="1448" loading="lazy">
+          <figcaption>Kjøkken og spiseplass – hytte 43</figcaption>
         </figure>
         <figure>
-          <img src="img/hytte-c-soverom.jpg" alt="Soverom med dobbeltseng">
-          <figcaption>Ett av to soverom</figcaption>
+          <img src="img/hytte-43/soverom.webp" alt="Soverom med familiekøye i hytte 43" width="1086" height="1448" loading="lazy">
+          <figcaption>Soverom med familiekøye – hytte 43</figcaption>
         </figure>
         <figure>
-          <img src="img/hytte-c-bad.jpg" alt="Bad med dusj og toalett">
-          <figcaption>Bad i en av hyttene</figcaption>
+          <img src="img/hytte-43/soverom-vindu.webp" alt="Familiekøye og vindu på soverommet i hytte 43" width="1448" height="1086" loading="lazy">
+          <figcaption>Soverom sett fra døren – hytte 43</figcaption>
         </figure>
         <figure>
-          <img src="img/bungalow-ute.jpg" alt="Hvit hytte med overbygd veranda">
-          <figcaption>Hytte med veranda</figcaption>
+          <img src="img/hytte-43/bad-dusj.webp" alt="Bad med dusj, toalett og servant i hytte 43" width="1086" height="1448" loading="lazy">
+          <figcaption>Bad med dusj og toalett – hytte 43</figcaption>
         </figure>
         <figure>
-          <img src="img/hytte-c-ute.jpg" alt="Rød hytte omgitt av furutrær">
-          <figcaption>Hytte i rolige omgivelser</figcaption>
+          <img src="img/hytte-43/bad-servant.webp" alt="Servant, rundt speil og dusj i hytte 43" width="1086" height="1448" loading="lazy">
+          <figcaption>Servant og dusj – hytte 43</figcaption>
         </figure>
       </div>
     </div>
