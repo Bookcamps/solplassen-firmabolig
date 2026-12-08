@@ -1,0 +1,11 @@
+import {readFile, writeFile, mkdir, copyFile} from 'node:fs/promises';
+import {origin, pages} from './site-config.mjs';
+const preview = process.env.VERCEL_ENV === 'preview' || process.env.SITE_NOINDEX === 'true';
+let html = await readFile('dist/index.html','utf8');
+if (preview) html = html.replace('</head>','<meta name="robots" content="noindex, nofollow"></head>');
+await writeFile('dist/index.html', html);
+await mkdir('dist/img',{recursive:true});
+await copyFile('img/solplassen-delingsbilde-v2.png','dist/img/solplassen-delingsbilde-v2.png');
+await writeFile('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${preview?'':pages.map(path=>`<url><loc>${origin}${path}</loc></url>`).join('')}</urlset>\n`);
+await writeFile('dist/robots.txt',`User-agent: *\nAllow: /\n${preview?'':`Sitemap: ${origin}/sitemap.xml\n`}`);
+console.log(`SEO assets emitted (${preview?'noindex preview':'production'}).`);

@@ -143,6 +143,7 @@ function setConsent(allowed: boolean): void {
   banner.hidden = true;
 
   if (allowed) {
+    if (window.fbq && pixelInitialized) window.fbq("consent", "grant");
     initializeMetaPixel();
   } else {
     if (window.fbq && pixelInitialized) window.fbq("consent", "revoke");
@@ -214,6 +215,7 @@ form.addEventListener("submit", async (event) => {
       method: "POST",
       body: data,
       headers: { Accept: "application/json" },
+      signal: AbortSignal.timeout(20000),
     });
     if (!response.ok) throw new Error("Formspree avviste forespørselen");
 

@@ -8,3 +8,7 @@ img/leilighet.jpg
 # Lokale npm- og byggfiler
 node_modules/
 dist/
+qa/
+.env*
+!.env.example
+*.tsbuildinfo

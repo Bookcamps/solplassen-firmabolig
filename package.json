@@ -5,12 +5,17 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "build": "npm run typecheck && vite build && node scripts/build-meta.mjs",
+    "preview": "node scripts/preview.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters --noFallthroughCasesInSwitch",
+    "check:seo": "node scripts/check-seo.mjs"
   },
   "devDependencies": {
     "typescript": "^7.0.2",
-    "vite": "^6.4.5"
+    "vite": "8.4.2"
+  },
+  "engines": {
+    "node": ">=24 <25"
   }
 }
