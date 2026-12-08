@@ -15,3 +15,7 @@ Baseline: Bookcamps/solplassen-firmabolig 63f28c0. Node 24.23.0, TypeScript 7.0.
 Bevis i ignorert qa/: baseline/, 3221-*.png (før), 3222-*.png (etter), verify.mjs og result.json. Analytics/Meta/Formspree er avskåret og simulert i nettlesertesten; ingen ekte henvendelse eller sporingshendelse sendt. Google Fonts lastes normalt. Vite8 minifiserte opprinnelig inline-CSS og ga små pikselforskjeller; cssMinify:false løste dette uten kilde-CSS-endring. Testoppsettet fikk isolerte nettleserkontekster per skjermbredde for å unngå at samtykke ble gjenbrukt mellom scenarier.
 
 Ikke bekreftet: faktisk Formspree/e-postlevering, fysisk telefon, full manuell tilgjengelighetsrevisjon, Lighthouse/feltmålinger, Search Console og endelig Vercel-oppførsel etter push. Lokale headere og 404 beviser ikke at hostingkonfigurasjonen er tatt i bruk. Ingen nye sider, kundepåstander, bilder eller visuell design er lagt til.
+
+## Hovedagentens produksjonskontroll
+
+Etter push103244d: node scripts/check-seo.mjs https://bedrift.solplassen.no bestod. Lighthouse mobil på offentlig domene:96/97/100/100 (ytelse/tilgjengelighet/beste praksis/SEO), LCP2,6s, CLS0,003. Rapport qa/lighthouse-production.json. Eksisterende fargekontrast og bilderessurser har forbedringspotensial, men det er ikke gjort designendringer. Laboratoriemåling, ikke feltdata. Ekte Formspree-levering er ikke testet.
